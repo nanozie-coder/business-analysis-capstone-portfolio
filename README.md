@@ -40,3 +40,13 @@ business-analysis-capstone-portfolio/
 ```
 
 [GitHub profile](https://github.com/nanozie-coder)
+
+---
+
+## Intellectual Property & Commercial Licensing
+
+© 2026 Ndubuisi Anozie. All rights reserved in original materials authored and owned by Ndubuisi Anozie. Third-party and contributor rights, existing licences and applicable law remain unaffected.
+
+Educational, internship and collaborative materials remain subject to their respective ownership and authorisation requirements.
+
+For authorised reuse or commercial licensing, contact the repository owner. See [LICENSE.md](LICENSE.md).
